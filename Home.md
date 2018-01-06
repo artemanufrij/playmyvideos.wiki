@@ -1,5 +1,3 @@
-Welcome to the playmyvideos wiki!
-
 ## Hotkeys
 `[Space]` play/pause
 
