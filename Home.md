@@ -10,3 +10,7 @@
 `[Shift+Right]` seek +5 minutes
 
 `[Alt+Left]` Move back to Library View
+
+`[F11]` Toggle Fullscreen
+
+`[Esc]` Empty Search term or close Box view
